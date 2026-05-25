@@ -1,0 +1,77 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Editor and temp files
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+*.orig
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+
+# Static site generators / build outputs
+_site/
+_book/
+book/
+dist/
+public/
+out/
+.next/
+.nuxt/
+.vuepress/
+.vuepress/dist/
+docs/.vuepress/dist/
+.vitepress/dist/
+_build/
+
+# Jekyll
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Generated documents
+*.pdf
+*.docx
+*.epub
+
+# Markdown backups
+*.md.bak
+*.md~
+*.markdown~
+*.md.orig
+
+# Caches
+.cache/
+.cache-loader/
+parcel-cache/
+.yarn/cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# System
+Thumbs.db
+
+# Temporary
+tmp/
+temp/
